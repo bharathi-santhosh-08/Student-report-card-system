@@ -1,0 +1,39 @@
+{
+    "1": {
+        "name": "Bharathi",
+        "roll_number": 1,
+        "marks": {
+            "Tamil": 90,
+            "English": 78,
+            "Maths": 67,
+            "Science": 56,
+            "Social": 78
+        }
+    },
+    "2": {
+        "name": "Balaji",
+        "roll_number": 2,
+        "marks": {
+            "Tamil": 97,
+            "English": 56,
+            "Maths": 98,
+            "Science": 56,
+            "Social": 9
+        }
+    },
+    "4": {
+        "name": "Santhosh",
+        "roll_number": 4,
+        "marks": {
+            "Tamil": 78,
+            "English": 45,
+            "Maths": 34,
+            "Science": 89,
+            "Social": 78
+        }
+    }
+}
+
+
+
+
